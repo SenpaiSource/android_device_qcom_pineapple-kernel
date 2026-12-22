@@ -308,6 +308,7 @@ qrtr-smd.ko
 qrtr-mhi.ko
 horae_shell_temp.ko
 oplus_ak09970.ko
+oplus_bsp_file_read_record.ko
 oplus_bsp_ist_down.ko
 oplus_bsp_ist_up.ko
 oplus_bsp_mxm_down.ko

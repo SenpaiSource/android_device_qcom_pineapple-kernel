@@ -11,7 +11,7 @@
 /lib/modules/clk-dummy.ko: /lib/modules/clk-qcom.ko /lib/modules/gdsc-regulator.ko /lib/modules/debug-regulator.ko /lib/modules/proxy-consumer.ko /lib/modules/crm.ko /lib/modules/qcom_ipc_logging.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
 /lib/modules/oplus_network_satellite_hl7603.ko:
 /lib/modules/oplus_bsp_mxm_up.ko: /lib/modules/oplus_bsp_tri_key.ko /lib/modules/kernel_fb.ko /lib/modules/olc.ko /lib/modules/panel_event_notifier.ko
-/lib/modules/oplus_bsp_zram_opt.ko: /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/oplus_bsp_mm_osvelte.ko
+/lib/modules/oplus_bsp_zram_opt.ko: /lib/modules/oplus_bsp_hybridswap_zram.ko /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
 /lib/modules/oplus_vip_binder.ko:
 /lib/modules/oplus_bsp_zstdn.ko: /lib/modules/oplus_bsp_mm_osvelte.ko
 /lib/modules/repeater.ko:
@@ -122,7 +122,7 @@
 /lib/modules/coresight-csr.ko: /lib/modules/coresight.ko
 /lib/modules/minidump.ko: /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
 /lib/modules/crm.ko: /lib/modules/qcom_ipc_logging.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
-/lib/modules/oplus_exit_mm_optimize.ko: /lib/modules/oplus_bsp_hybridswap_zram.ko /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
+/lib/modules/oplus_exit_mm_optimize.ko: /lib/modules/oplus_bsp_hybridswap_zram.ko /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
 /lib/modules/oplus_connectivity_sla.ko:
 /lib/modules/qti_qmi_cdev.ko: /lib/modules/qmi_helpers.ko
 /lib/modules/altmode-glink.ko: /lib/modules/pmic_glink.ko /lib/modules/pdr_interface.ko /lib/modules/qmi_helpers.ko /lib/modules/rproc_qcom_common.ko /lib/modules/qcom_smd.ko /lib/modules/qcom_glink_smem.ko /lib/modules/qcom_glink.ko /lib/modules/qcom_aoss.ko /lib/modules/qcom_ipc_logging.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
@@ -228,7 +228,7 @@
 /lib/modules/oplus_sensor_feedback.ko: /lib/modules/kernel_fb.ko /lib/modules/smem.ko
 /lib/modules/dmesg_dumper.ko: /lib/modules/gh_panic_notifier.ko /lib/modules/gunyah_loader.ko /lib/modules/mdt_loader.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
 /lib/modules/oplus_bsp_dfr_shutdown_speed.ko:
-/lib/modules/oplus_bsp_fg_protect.ko: /lib/modules/oplus_bsp_hybridswap_zram.ko /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
+/lib/modules/oplus_bsp_fg_protect.ko: /lib/modules/oplus_bsp_hybridswap_zram.ko /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
 /lib/modules/oplus_network_game_first.ko:
 /lib/modules/qrtr.ko: /lib/modules/qcom_ipc_logging.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
 /lib/modules/si_haptic.ko: /lib/modules/haptic_feedback.ko /lib/modules/kernel_fb.ko /lib/modules/boot_mode.ko /lib/modules/oplus_charger_present.ko /lib/modules/oplus_ftm_mode.ko /lib/modules/oplusboot.ko
@@ -255,12 +255,13 @@
 /lib/modules/oplus_network_data_module.ko:
 /lib/modules/ua_cpu_ioctl.ko: /lib/modules/oplus_bsp_frame_boost.ko /lib/modules/oplus_bsp_eas_opt.ko /lib/modules/oplus_bsp_sched_assist.ko
 /lib/modules/i2c-msm-geni.ko: /lib/modules/msm_gpi.ko /lib/modules/boot_mode.ko /lib/modules/oplus_charger_present.ko /lib/modules/oplus_ftm_mode.ko /lib/modules/oplusboot.ko /lib/modules/qcom_ipc_logging.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
-/lib/modules/oplus_bsp_hybridswap_zram.ko: /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
+/lib/modules/oplus_bsp_hybridswap_zram.ko: /lib/modules/oplus_bsp_schedinfo.ko /lib/modules/oplus_bsp_sched_assist.ko /lib/modules/oplus_bsp_zsmalloc.ko /lib/modules/panel_event_notifier.ko /lib/modules/oplus_bsp_mm_osvelte.ko
 /lib/modules/sys_pm_vx.ko: /lib/modules/qcom_stats.ko /lib/modules/qcom_aoss.ko /lib/modules/oplus_bsp_boot_projectinfo.ko /lib/modules/buildvariant.ko /lib/modules/oplusboot.ko /lib/modules/qcom_ipc_logging.ko /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
 /lib/modules/oplus_network_sk_predict.ko: /lib/modules/oplus_network_data_module.ko
 /lib/modules/oplus_bsp_dfr_theia.ko: /lib/modules/panel_event_notifier.ko
 /lib/modules/memory_dump_v2.ko: /lib/modules/minidump.ko /lib/modules/qcom_dma_heaps.ko /lib/modules/msm_dma_iommu_mapping.ko /lib/modules/mem_buf_dev.ko /lib/modules/secure_buffer.ko /lib/modules/qcom-scm.ko /lib/modules/gh_rm_drv.ko /lib/modules/gh_msgq.ko /lib/modules/gh_dbl.ko /lib/modules/gh_arm_drv.ko /lib/modules/oplus_bsp_mm_osvelte.ko /lib/modules/smem.ko /lib/modules/debug_symbol.ko
 /lib/modules/qseecom_proxy.ko:
+/lib/modules/oplus_bsp_file_read_record.ko: /lib/modules/oplus_bsp_mm_osvelte.ko
 /lib/modules/oplus_network_app_monitor.ko:
 /lib/modules/sg.ko:
 /lib/modules/oplus_bsp_dfr_init_watchdog.ko:

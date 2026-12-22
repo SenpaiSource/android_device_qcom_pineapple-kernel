@@ -9,7 +9,7 @@
 /vendor/lib/modules/oplus_network_satellite_hl7603.ko:
 /vendor/lib/modules/cnss_plat_ipc_qmi_svc.ko: /vendor/lib/modules/qmi_helpers.ko
 /vendor/lib/modules/oplus_bsp_mxm_up.ko: /vendor/lib/modules/oplus_bsp_tri_key.ko /vendor/lib/modules/panel_event_notifier.ko
-/vendor/lib/modules/oplus_bsp_zram_opt.ko:
+/vendor/lib/modules/oplus_bsp_zram_opt.ko: /vendor/lib/modules/oplus_bsp_hybridswap_zram.ko /vendor/lib/modules/oplus_bsp_zsmalloc.ko /vendor/lib/modules/panel_event_notifier.ko
 /vendor/lib/modules/oplus_vip_binder.ko:
 /vendor/lib/modules/oplus_bsp_zstdn.ko:
 /vendor/lib/modules/qce50_dlkm.ko: /vendor/lib/modules/sps_drv.ko
@@ -229,6 +229,7 @@
 /vendor/lib/modules/oplus_bsp_dfr_theia.ko: /vendor/lib/modules/panel_event_notifier.ko
 /vendor/lib/modules/qseecom_proxy.ko:
 /vendor/lib/modules/qrng_dlkm.ko:
+/vendor/lib/modules/oplus_bsp_file_read_record.ko:
 /vendor/lib/modules/oplus_network_app_monitor.ko:
 /vendor/lib/modules/sg.ko:
 /vendor/lib/modules/q6_dlkm.ko:

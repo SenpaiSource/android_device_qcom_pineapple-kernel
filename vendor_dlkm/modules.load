@@ -221,6 +221,7 @@ oplus_bsp_dfr_theia.ko
 oplus_bsp_dfr_ubt.ko
 oplus_bsp_dynamic_readahead.ko
 oplus_bsp_fg_protect.ko
+oplus_bsp_file_read_record.ko
 oplus_bsp_game_opt.ko
 oplus_bsp_hybridswap_zram.ko
 oplus_bsp_ist_down.ko
