@@ -190,6 +190,7 @@
 /vendor/lib/modules/qcom_sysmon.ko: /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/ucsi_glink.ko: /vendor/lib/modules/pmic_glink.ko /vendor/lib/modules/pdr_interface.ko /vendor/lib/modules/qmi_helpers.ko /vendor/lib/modules/rproc_qcom_common.ko /vendor/lib/modules/qcom_smd.ko /vendor/lib/modules/qcom_glink_smem.ko /vendor/lib/modules/qcom_glink.ko
 /vendor/lib/modules/oplus_bsp_tp_notify.ko:
+/vendor/lib/modules/oplus_udfps_notify.ko: /vendor/lib/modules/oplus_bsp_tp_notify.ko
 /vendor/lib/modules/oplus_bsp_zsmalloc.ko:
 /vendor/lib/modules/stm_core.ko:
 /vendor/lib/modules/bwmon.ko:

@@ -87,6 +87,7 @@ drm_display_helper.ko
 lt9611uxc.ko
 oplus_bsp_fw_update.ko
 oplus_bsp_tp_notify.ko
+oplus_udfps_notify.ko
 qseecom_proxy.ko
 aw8697.ko
 haptic.ko
